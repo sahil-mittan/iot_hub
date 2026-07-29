@@ -1,4 +1,4 @@
-# 🚧 NexTrack – Smart Mine Safety & Worker Tracking System
+# 🚧 NexTrack – Smart Mine Safety & Worker Tracking
 
 <div align="center">
 
